@@ -53,8 +53,8 @@ faturamento += c.medico.valorConsulta * 0.9;
 ```
 
 Print do teste:
-(adicione aqui)
-
+<img width="1201" height="735" alt="image" src="https://github.com/user-attachments/assets/039a5834-92fa-4052-8032-2fec77fe2bb5" />
+<img width="1839" height="168" alt="image" src="https://github.com/user-attachments/assets/aee0b1cd-8882-4ac1-ad64-0b0a9c7a111e" />
 Problema:
 Foi necessário alterar a classe `Main`, mostrando que a regra está no lugar errado.
 
@@ -69,8 +69,8 @@ private double valorConsulta;
 ```
 
 Print do erro:
-(adicione aqui)
-
+<img width="1025" height="247" alt="image" src="https://github.com/user-attachments/assets/26bab4a1-269e-43a7-b68b-b16c1a36d88b" />
+<img width="1821" height="220" alt="image" src="https://github.com/user-attachments/assets/f375f0f4-bc64-4080-99ad-41d8e14ddf51" />
 Problema:
 O sistema quebrou ao proteger os dados, indicando alto acoplamento.
 
@@ -85,8 +85,10 @@ Medico m1 = new Medico("Dr. João", 200.0);
 ```
 
 Print do resultado:
-(adicione aqui)
-
+<img width="757" height="107" alt="image" src="https://github.com/user-attachments/assets/67af404e-06be-4f32-bef5-ef6205f5b00f" />
+<img width="1267" height="183" alt="image" src="https://github.com/user-attachments/assets/78ab3dfc-cdd9-4067-b427-85a96e2118fa" />
+<img width="1023" height="150" alt="image" src="https://github.com/user-attachments/assets/93c88625-299e-4dcd-b93f-63e8bf7ac705" />
+<img width="1454" height="184" alt="image" src="https://github.com/user-attachments/assets/b561c2fd-f2b9-4f16-a80b-f21a141abceb" />
 Problema:
 O faturamento retornou 0, pois o sistema dependia de texto fixo.
 
@@ -113,8 +115,12 @@ return medico.getValorConsulta() * 0.9;
 ```
 
 Print do teste:
-(adicione aqui)
+<img width="1021" height="445" alt="image" src="https://github.com/user-attachments/assets/69f3c951-0b9c-43f4-9d0f-5b114beab6db" />
+<img width="1583" height="173" alt="image" src="https://github.com/user-attachments/assets/14e10937-9eaa-43a2-a2a9-5571b6e96b33" />
 
+
+<img width="1036" height="365" alt="image" src="https://github.com/user-attachments/assets/0d019d50-c45a-4a14-94c7-91947554746b" />
+<img width="1490" height="152" alt="image" src="https://github.com/user-attachments/assets/8d2571ed-a2ab-42d0-90a5-fb6e038b0def" />
 Resultado:
 Funcionou sem precisar alterar a `Main`.
 
@@ -123,8 +129,8 @@ Funcionou sem precisar alterar a `Main`.
 ### Teste 2: Encapsulamento
 
 Print:
-(adicione aqui)
-
+<img width="966" height="563" alt="image" src="https://github.com/user-attachments/assets/c70104b2-88fa-45e7-9f5c-28b63bf4a6cc" />
+<img width="1302" height="189" alt="image" src="https://github.com/user-attachments/assets/bd3b2bdd-f55a-41e5-984a-4f349675bdd6" />
 Resultado:
 O sistema continuou funcionando normalmente.
 
@@ -133,8 +139,10 @@ O sistema continuou funcionando normalmente.
 ### Teste 3: Mudança no nome do médico
 
 Print:
-(adicione aqui)
-
+<img width="814" height="363" alt="image" src="https://github.com/user-attachments/assets/3b2172a2-7261-4fed-a1cf-495c62aafe6b" />
+<img width="773" height="182" alt="image" src="https://github.com/user-attachments/assets/f28991ef-7013-4fc6-b8ab-f6d6cf873632" />
+<img width="816" height="359" alt="image" src="https://github.com/user-attachments/assets/1b2c01df-3323-4c36-b728-6bc7cb22fa76" />
+<img width="794" height="194" alt="image" src="https://github.com/user-attachments/assets/80ca3e15-393d-4ad4-9331-d08c3733374b" />
 Resultado:
 O sistema continuou funcionando corretamente.
 
