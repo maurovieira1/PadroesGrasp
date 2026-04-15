@@ -106,6 +106,7 @@ Neste cenário, as responsabilidades foram distribuídas corretamente:
 * `Clinica` controla o sistema (Controller)
 * `Consulta` calcula seu valor (Information Expert)
 * `Clinica` cria consultas (Creator)
+* `Medico` protege dados e reduz dependências diretas da Main (Low Coupling)
 
 ---
 
